@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dirkdepre.github.io/dirkdepre-site/sitemap.xml
+Sitemap: https://www.dirkdepre.net/sitemap.xml
